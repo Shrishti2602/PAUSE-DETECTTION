@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"PAUSE Link Check (Prototype)","version":"1.0.0","description":"Warns before navigating to structurally suspicious links.","permissions":["storage"],"host_permissions":[],"content_scripts":[{"matches":["http://*/*","https://*/*"],"js":["content.js"],"run_at":"document_start"}]}
